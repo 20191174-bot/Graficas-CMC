@@ -44,7 +44,7 @@ else:
     )
 
 st.title(
-    "Sistema de generación automática de gráficas"
+    "Generación automática de gráfica"
 )
 
 st.subheader(
