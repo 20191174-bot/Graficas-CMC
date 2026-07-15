@@ -26,7 +26,7 @@ st.set_page_config(
 # RUTAS DEL PROYECTO
 # =========================================================
 RUTA_PROYECTO = Path(__file__).parent
-RUTA_LOGO = RUTA_PROYECTO / "logo_cmc.png"
+RUTA_LOGO = RUTA_PROYECTO / "logo_cmc.PNG"
 RUTA_PLANTILLA = RUTA_PROYECTO / "plantilla_DR1y2.xlsx"
 
 
