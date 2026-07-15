@@ -48,12 +48,12 @@ st.title(
 )
 
 st.subheader(
-    "Supervisión Ambiental y Geotécnica"
+    "Información Geotécnica"
 )
 
 st.write(
     "Descarga la plantilla, completa los datos de monitoreo "
-    "y vuelve a subirla para generar las gráficas."
+    "y vuelve a subirla para generar las gráficas correspondientes"
 )
 
 
@@ -63,7 +63,7 @@ st.write(
 st.markdown("---")
 
 st.subheader(
-    "1. Descargar formato Excel"
+    "1. Descargar formato Excel (Depósito de Relaves N°1 y 2)"
 )
 
 if RUTA_PLANTILLA.exists():
